@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/as535364/Leetcode-Solution/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0657-robot-return-to-origin](https://github.com/as535364/Leetcode-Solution/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0811-subdomain-visit-count](https://github.com/as535364/Leetcode-Solution/tree/main/0811-subdomain-visit-count/) | Medium |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/as535364/Leetcode-Solution/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/as535364/Leetcode-Solution/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [1559-detect-cycles-in-2d-grid](https://github.com/as535364/Leetcode-Solution/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/as535364/Leetcode-Solution/tree/main/1722-minimize-hamming-distance-after-swap-operations/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/as535364/Leetcode-Solution/tree/main/2685-count-the-number-of-complete-components/) | Medium |
@@ -114,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/as535364/Leetcode-Solution/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [1559-detect-cycles-in-2d-grid](https://github.com/as535364/Leetcode-Solution/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/as535364/Leetcode-Solution/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [3372-maximize-the-number-of-target-nodes-after-connecting-trees-i](https://github.com/as535364/Leetcode-Solution/tree/main/3372-maximize-the-number-of-target-nodes-after-connecting-trees-i/) | Medium |
@@ -169,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/as535364/Leetcode-Solution/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [3372-maximize-the-number-of-target-nodes-after-connecting-trees-i](https://github.com/as535364/Leetcode-Solution/tree/main/3372-maximize-the-number-of-target-nodes-after-connecting-trees-i/) | Medium |
 ## Combinatorics
 | Problem Name | Difficulty |
@@ -197,5 +201,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/as535364/Leetcode-Solution/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [2043-simple-bank-system](https://github.com/as535364/Leetcode-Solution/tree/main/2043-simple-bank-system/) | Medium |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/as535364/Leetcode-Solution/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 <!---LeetCode Topics End-->
